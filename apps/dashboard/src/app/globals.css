@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f1f7f4;
+  --foreground: #0f172a;
+  --emerald-900: #1c5f3a;
+  --emerald-700: #2f7d4e;
+  --emerald-500: #4f9f5f;
+  --emerald-200: #cde9d7;
+  --sand-100: #f4f1ea;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: radial-gradient(circle at top left, rgba(76, 159, 95, 0.18), transparent 45%),
+    radial-gradient(circle at bottom right, rgba(209, 231, 221, 0.8), transparent 55%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
